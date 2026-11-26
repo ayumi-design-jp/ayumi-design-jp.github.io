@@ -1,0 +1,156 @@
+/* ================================================================
+   AYUMI.DESIGN — Shared hero layout
+   Applies to: TOP, WORKS, EXPERIENCE, ABOUT (not LUMO).
+   Loaded LAST, after the existing page styles.
+
+   Common rules:
+   - Max width: 1180px, with responsive margins on each side
+   - Contained (not edge-to-edge) hero on all four pages
+   - WORKS / EXPERIENCE / ABOUT: 300px height on desktop
+   - TOP: retains its original visual and generous height
+   - Below 960px: natural content height to prevent clipping
+   ================================================================ */
+
+:root {
+  --hero-max-width: 1180px;
+  --hero-side-space: 8vw;
+  --subpage-hero-height: 300px;
+}
+
+/* Match the original editorial reading width, including navigation,
+   section bodies, and the hero. This stylesheet is loaded only on
+   TOP, WORKS, EXPERIENCE, ABOUT, never on LUMO. */
+.container {
+  width: min(var(--hero-max-width), calc(100% - var(--hero-side-space)));
+}
+
+/* One horizontal grid for hero and ordinary content alike. */
+.home-hero,
+.page-hero,
+.about-editorial .about-cover {
+  box-sizing: border-box;
+  width: min(var(--hero-max-width), calc(100% - var(--hero-side-space)));
+  margin-inline: auto;
+}
+
+/* Containers nested inside a contained hero must not receive the
+   global 8vw gutter a SECOND time. Their left edges now align with
+   the header and the sections directly beneath. */
+.home-hero > .hero-layout,
+.page-hero > .page-hero-inner,
+.about-editorial .about-cover > .about-cover-inner {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin-inline: auto;
+}
+
+/* TOP: only its outside width changes; artwork and text are preserved. */
+@media (min-width: 961px) {
+  .home-hero {
+    background-size: 100% 100%, cover;
+    background-position: center, center 53%;
+  }
+  .home-hero .hero-layout {
+    min-height: 550px;
+  }
+
+  /* The two original .page-hero variants share the same geometry. */
+  .page-hero {
+    height: var(--subpage-hero-height);
+    min-height: 0;
+    display: flex;
+    align-items: center;
+  }
+  .page-hero > .page-hero-inner {
+    box-sizing: border-box;
+    padding-block: 24px;
+  }
+  .page-hero h1 {
+    margin-block: 12px;
+    font-size: clamp(30px, 3vw, 42px);
+    line-height: 1.45;
+  }
+  .page-hero p {
+    line-height: 1.8;
+  }
+
+  /* ABOUT: replace the old competing 400/360px minima. */
+  .about-editorial .about-cover {
+    height: var(--subpage-hero-height);
+    min-height: 0;
+  }
+  .about-editorial .about-cover > .about-cover-inner {
+    box-sizing: border-box;
+    width: min(var(--hero-max-width), 100%);
+    height: 100%;
+    min-height: 0;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+  }
+  .about-editorial .about-cover-copy {
+    box-sizing: border-box;
+    width: 62%;
+    max-width: 650px;
+    padding-block: 10px;
+  }
+  .about-editorial .about-eyebrow {
+    margin-bottom: 8px;
+    font-size: 11px;
+  }
+  .about-editorial .about-cover h1 {
+    font-size: clamp(28px, 2.8vw, 38px);
+    line-height: 1.45;
+    margin-bottom: 4px;
+  }
+  .about-editorial .about-english {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+  .about-editorial .about-short-rule {
+    margin-block: 12px 10px;
+  }
+  .about-editorial .about-lead {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  .about-editorial .about-handwritten {
+    right: 19%;
+    top: 11%;
+    font-size: 21px;
+  }
+}
+
+/* Tablet: preserve the page-specific responsive typography and let
+   each hero grow if text needs room. */
+@media (min-width: 661px) and (max-width: 960px) {
+  .page-hero,
+  .about-editorial .about-cover {
+    height: auto;
+    min-height: 260px;
+  }
+  .about-editorial .about-cover > .about-cover-inner {
+    min-height: 300px;
+  }
+}
+
+/* Mobile: same 17px outer margins as the global .container.
+   Content-first sizing avoids clipped headings and descriptions. */
+@media (max-width: 660px) {
+  .container,
+  .home-hero,
+  .page-hero,
+  .about-editorial .about-cover {
+    width: calc(100% - 34px);
+  }
+  .page-hero,
+  .about-editorial .about-cover {
+    height: auto;
+    min-height: 0;
+  }
+  .about-editorial .about-cover > .about-cover-inner {
+    height: auto;
+    min-height: 425px;
+  }
+}

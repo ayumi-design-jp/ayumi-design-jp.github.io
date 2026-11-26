@@ -1,0 +1,77 @@
+/* =====================================================
+   AYUMI.DESIGN | LUMO detail alignment
+   Match promotion.html's content frame (1160px / 72px).
+   Load AFTER lumo-showcase.css and lumo-fix.css.
+   This file affects only lumo.html.
+   ===================================================== */
+
+/* Same horizontal rhythm as promotion.html, including the hero. */
+.lumo-showcase .container {
+  box-sizing: border-box;
+  width: min(1160px, calc(100% - 72px));
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+/* Key fix: the LUMO hero itself used to occupy the full viewport. */
+.lumo-showcase .lumo-intro {
+  box-sizing: border-box;
+  width: min(1160px, calc(100% - 72px));
+  margin-inline: auto;
+}
+
+/* Do not subtract the page margins twice inside the hero. */
+.lumo-showcase .lumo-intro > .lumo-intro-inner {
+  width: 100%;
+  max-width: none;
+  margin-inline: auto;
+}
+
+/* Same breadcrumb tone/spacing as the sales-promotion page. */
+.lumo-showcase .lumo-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+  margin: 0 0 18px;
+  color: #5d4e46;
+  font-family: 'DM Sans', 'Noto Sans JP', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: .02em;
+}
+.lumo-showcase .lumo-breadcrumb a {
+  color: #d58a5e;
+  text-decoration: none;
+}
+.lumo-showcase .lumo-breadcrumb a:hover,
+.lumo-showcase .lumo-breadcrumb a:focus-visible {
+  text-decoration: underline;
+}
+.lumo-showcase .lumo-intro-inner {
+  padding-top: 26px;
+}
+
+/* Tablet: avoid narrow side columns and preserve breathing room. */
+@media (max-width: 900px) {
+  .lumo-showcase .container,
+  .lumo-showcase .lumo-intro {
+    width: calc(100% - 46px);
+  }
+}
+
+/* Mobile layout stays stacked, with the hero image still inside the frame. */
+@media (max-width: 660px) {
+  .lumo-showcase .container,
+  .lumo-showcase .lumo-intro {
+    width: calc(100% - 34px);
+  }
+  .lumo-showcase .lumo-breadcrumb {
+    font-size: 11px;
+    margin-bottom: 12px;
+  }
+  .lumo-showcase .lumo-intro-inner {
+    padding-top: 20px;
+  }
+}
