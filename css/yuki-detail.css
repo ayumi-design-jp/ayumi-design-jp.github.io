@@ -1,0 +1,84 @@
+/* AYUMI.DESIGN | 幸の名刺 詳細ページ (2026-11) */
+/* 変更範囲は .yuki-detail 以下のみ。共通ヘッダー、フッターは既存CSSを継承 */
+.yuki-detail{--y-ink:#302923;--y-muted:#776960;--y-accent:#be8c70;--y-border:#e8ded5;color:var(--y-ink);background:#fcfaf7}
+.yuki-detail h1,.yuki-detail h2{font-family:var(--serif,'Noto Serif JP',serif);font-weight:400}
+.yuki-detail p{margin:0}.yuki-shell{width:min(1180px,calc(100% - 8vw));margin:auto;padding:24px 0 64px}
+.yuki-breadcrumb{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 20px;font-size:12px;font-weight:600;color:#5d4e46}.yuki-breadcrumb a{color:#d58a5e}.yuki-breadcrumb a:hover{text-decoration:underline}
+.yuki-hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px 36px;align-items:center;background:linear-gradient(120deg,#f9f4ef,#f7efe9);padding:34px 38px 22px;margin-bottom:10px}
+.yuki-hero-copy{min-width:0;align-self:center}.yuki-kicker{font-size:11px;letter-spacing:.18em;color:#8e705f;display:flex;align-items:center;gap:10px}.yuki-kicker-bar{width:26px;height:1px;background:#cbbdb3}
+.yuki-hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(47px,5.4vw,76px);letter-spacing:.015em;line-height:1.12;margin:13px 0 2px}.yuki-hero-sub{letter-spacing:.42em;font-size:12px;color:#7a6459;margin:0 0 24px!important}
+.yuki-hero h2{font-size:clamp(22px,2.4vw,30px);line-height:1.6;margin:23px 0 15px}.yuki-lead{max-width:490px;font-size:12.5px;line-height:2.05;color:#5c534c}
+.yuki-hero-photo{position:relative;min-width:0;margin:0;align-self:stretch;display:flex;align-items:center}.yuki-hero-photo img{display:block;width:100%;height:auto;aspect-ratio:1.55;object-fit:cover;box-shadow:0 12px 28px #6e4b3420}.yuki-hero-photo figcaption{position:absolute;bottom:8px;right:14px;letter-spacing:.15em;font-size:9px;color:#fff;text-shadow:0 1px 3px #433}
+.yuki-meta{grid-column:1/-1;border-top:1px solid #c7b7aa;padding-top:15px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;background:#ffffff30}.yuki-meta>div{padding-left:16px;border-left:1px solid #bba89a}.yuki-meta small,.yuki-meta span{display:block}.yuki-meta small{font-size:10px;letter-spacing:.18em;color:#8e705f;margin-bottom:6px}.yuki-meta span{font-size:11px;color:#5e554f;line-height:1.7}
+.yuki-section{padding:42px 0;border-bottom:1px solid var(--y-border)}.yuki-section-head{display:flex;gap:17px;align-items:flex-start;margin-bottom:24px}.yuki-section-head>span{font:400 22px Georgia,serif;color:#a76c50;line-height:1.2}.yuki-section-head>div{flex:1;min-width:0}.yuki-section-head p{font-size:11px;letter-spacing:.2em;color:#8e705f;margin:0 0 5px}.yuki-section-head h2{font-size:clamp(20px,2.15vw,27px);line-height:1.55;margin:0}
+.yuki-concept-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,.65fr);align-items:center;gap:26px}.yuki-text{border-right:1px solid var(--y-border);padding-right:23px}.yuki-text p{font-size:13px;line-height:2.05;color:#514a46;margin-bottom:13px}.yuki-keywords{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.yuki-keywords span{aspect-ratio:1;min-height:75px;border-radius:50%;display:grid;place-items:center;text-align:center;padding:5px;background:#f2eae2;font-size:11px;line-height:1.8;color:#65544a}.yuki-keywords span:nth-child(4){grid-column:1/2}.yuki-mood{display:flex;align-items:center;gap:12px;height:170px}.yuki-mood-photo{width:49%;height:100%;background-image:url('../images/yuki-original.jpg');background-size:450%;background-position:11% 14%;filter:saturate(.72);border-radius:3px}.yuki-mood-script{font:italic 26px/1.3 Georgia,serif;color:#a27e6d;transform:rotate(-12deg)}
+.yuki-section-lead{font-size:12px;line-height:1.9;color:#75675f;margin:0 0 22px!important;max-width:780px}.yuki-symbol-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.yuki-symbol-card{padding:19px 16px;background:#fbf7f3;border:1px solid #eee5dd;min-width:0}.yuki-symbol-number{font:16px Georgia,serif;color:#b4866c}.yuki-glyph{height:125px;display:grid;place-items:center;color:#a58d79;font:72px Georgia,serif;font-weight:400}.yuki-glyph-ribbon{transform:rotate(-12deg);font-style:italic}.yuki-glyph-scissors{font-family:serif;font-size:66px}.yuki-glyph-line{font-size:90px}.yuki-symbol-card h3{font-size:13px;margin:0 0 7px;font-weight:600}.yuki-symbol-card p{font-size:11px;line-height:1.9;color:#6b6059}.yuki-symbol-final{min-width:0;margin:0;background:#f6eee7;padding:13px;display:flex;flex-direction:column;justify-content:center}.yuki-symbol-final img{aspect-ratio:1.1;object-fit:cover;object-position:71% center;width:100%}.yuki-symbol-final figcaption{font-size:10px;color:#857267;margin-top:9px;text-align:center}
+.yuki-process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.yuki-process-card{min-width:0}.yuki-process-visual{height:155px;background:#f7f0ea;position:relative;overflow:hidden;margin-bottom:13px;display:flex;align-items:center;justify-content:center}.yuki-process-card h3{font-size:13px;margin:0 0 5px;font-weight:600}.yuki-process-card p{font-size:11px;line-height:1.85;color:#655b54}.visual-idea .sketch-line{display:block;position:absolute;border:1px solid #ae9580;width:100px;height:57px;border-radius:50%;transform:rotate(28deg)}.visual-idea .line-b{transform:rotate(-29deg)}.visual-idea .line-c{width:74px;height:43px;top:85px;border-color:#c0a68e}.visual-balance{gap:10px;color:#a68670;font:italic 18px Georgia,serif}.visual-balance span:nth-child(2){font-size:29px}.visual-balance span:nth-child(3){font-size:12px}.foil-line{display:block;width:140px;height:65px;border:3px double #b79553;border-radius:50%;transform:rotate(-20deg)}.foil-spark{font-size:28px;color:#b79553;position:absolute;top:18px;right:28px}.visual-layout img{width:100%;height:100%;object-fit:cover;object-position:center}.yuki-process-note{font-size:10px;color:#867970;margin-top:14px!important}
+.yuki-final-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:21px}.yuki-finish-card{background:#f4ebe3;padding:18px;margin:0;min-width:0}.yuki-finish-card img{width:100%;height:280px;object-fit:contain}.yuki-finish-back img{image-rendering:auto}.yuki-finish-card figcaption{font-size:11px;color:#665e58;margin-top:10px}.yuki-detail-row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:27px;align-items:center;margin-top:28px}.yuki-detail-image{height:200px;overflow:hidden;background:#f7efe9}.yuki-detail-image img{width:100%;height:100%;object-fit:cover;object-position:77% 52%;transform:scale(1.7)}.yuki-small-label{font-size:11px;letter-spacing:.21em;color:#9a7d6d}.yuki-detail-copy h3{font-size:19px;font-weight:500;margin:6px 0 10px;font-family:var(--serif,serif)}.yuki-detail-copy p{font-size:12px;line-height:1.9;color:#615750}.yuki-detail-copy .yuki-caution{font-size:10px;color:#8c8077;margin-top:13px}
+.yuki-disclaimer{font-size:10px;color:#88786d;line-height:1.9;margin:20px 0!important}.yuki-bottom-nav{display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--y-border);padding:24px 0 0}.yuki-bottom-nav a{font-size:12px;color:#b37b5a}.yuki-bottom-nav a:hover{text-decoration:underline}
+@media(max-width:1000px){.yuki-concept-grid{grid-template-columns:1.1fr 1fr}.yuki-mood{display:none}.yuki-symbol-grid,.yuki-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.yuki-shell{width:calc(100% - 34px);padding-top:18px}.yuki-hero{grid-template-columns:1fr;gap:20px;padding:25px 20px 20px}.yuki-hero h1{font-size:clamp(43px,10vw,63px)}.yuki-hero h2{font-size:23px;margin-top:18px}.yuki-hero-photo{grid-row:2}.yuki-hero-photo img{aspect-ratio:1.6}.yuki-meta{grid-template-columns:1fr;gap:11px;padding-top:14px}.yuki-meta>div{padding-left:12px}.yuki-section{padding:31px 0}.yuki-concept-grid{grid-template-columns:1fr}.yuki-text{padding:0;border:0}.yuki-keywords{max-width:360px}.yuki-mood{display:none}.yuki-final-grid{grid-template-columns:1fr}.yuki-detail-row{grid-template-columns:1fr;gap:13px}.yuki-finish-card img{height:auto;max-height:290px}.yuki-detail-image{height:190px}}
+@media(max-width:420px){.yuki-section-head{gap:10px}.yuki-symbol-grid,.yuki-process-grid{grid-template-columns:1fr 1fr;gap:9px}.yuki-symbol-card{padding:12px}.yuki-glyph{height:85px;font-size:50px}.yuki-symbol-card h3,.yuki-process-card h3{font-size:12px}.yuki-process-visual{height:115px}.yuki-breadcrumb{font-size:11px}.yuki-hero-sub{letter-spacing:.25em}}
+
+
+/* =============================================================
+  2026-11 FINAL REFINEMENT — hero / 01 / 02 / 03 ONLY
+  Existing shared site CSS and final-design section untouched.
+  ============================================================= */
+/* Editorial hero typography; keep Business Card on one line where space allows */
+.yuki-detail .yuki-hero{grid-template-columns:minmax(0,1.03fr) minmax(0,1.12fr);gap:22px 28px}
+.yuki-detail .yuki-hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(42px,4.25vw,62px);font-weight:400;letter-spacing:-.035em;line-height:1.12;margin:15px 0 7px;white-space:nowrap}
+.yuki-detail .yuki-hero h1 em{font-weight:400;font-style:italic;letter-spacing:-.045em;color:#8f745f}
+.yuki-detail .yuki-hero-sub{font-size:11px;letter-spacing:.33em;margin-bottom:16px!important}
+.yuki-detail .yuki-hero h2{font-size:clamp(23px,2.25vw,30px);line-height:1.62;letter-spacing:.06em;margin:16px 0 15px}
+.yuki-detail .yuki-hero-copy{padding-right:3px}
+/* 01: remove the fragmented tiny photo and handwriting; make clear two-part composition */
+.yuki-detail .yuki-concept-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:start}
+.yuki-detail .yuki-concept-message{padding:15px 26px 0 0;border-right:1px solid var(--y-border)}
+.yuki-detail .yuki-concept-message p{font-size:13px;line-height:2.05;color:#514a46;margin:10px 0 15px}
+.yuki-detail .yuki-mini-label{display:block;font:600 10px/1.6 var(--sans);letter-spacing:.21em;color:#b08369;margin-bottom:13px}
+.yuki-detail .yuki-concept-keywords{padding:15px 0 0}
+.yuki-detail .yuki-keyword-chips{display:flex;flex-wrap:wrap;gap:10px}
+.yuki-detail .yuki-keyword-chips span{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:9px 17px;border-radius:999px;background:#f1e8df;border:1px solid #f0e5db;color:#605047;font-size:12px;line-height:1.4}
+.yuki-detail .yuki-keyword-note{font:400 15px/1.9 var(--serif);color:#987764;margin-top:18px!important}
+/* 02: actual completed design enlarged; explanation to its side */
+.yuki-detail .yuki-symbol-story{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:36px;align-items:center}
+.yuki-detail .yuki-symbol-feature{margin:0;background:#f6eee7;padding:16px}
+.yuki-detail .yuki-symbol-feature img{display:block;width:100%;aspect-ratio:1.42;object-fit:cover}
+.yuki-detail .yuki-symbol-feature figcaption{font-size:10px;letter-spacing:.09em;color:#8d7768;margin-top:10px}
+.yuki-detail .yuki-symbol-points{display:grid;gap:15px}
+.yuki-detail .yuki-point{padding:0 0 14px;border-bottom:1px solid var(--y-border)}
+.yuki-detail .yuki-point:last-child{border-bottom:0;padding-bottom:0}
+.yuki-detail .yuki-point>span{font:600 10px/1.5 var(--sans);letter-spacing:.16em;color:#ba886d}
+.yuki-detail .yuki-point h3{font-size:16px;line-height:1.5;margin:5px 0 5px;font-weight:600}
+.yuki-detail .yuki-point p{font-size:12px;line-height:1.9;color:#655a52}
+/* 03: all four images are crops of the completed design, not fictional drafts */
+.yuki-detail .yuki-process-grid--real{gap:16px}
+.yuki-detail .yuki-process-grid--real .yuki-process-visual{height:174px;margin:0 0 12px;background:#f5eee8}
+.yuki-detail .yuki-process-grid--real .yuki-process-visual img{display:block;width:100%;height:100%;object-fit:cover}
+.yuki-detail .yuki-process-grid--real .yuki-process-step{display:block;font:600 10px/1.6 var(--sans);letter-spacing:.13em;color:#ac8065;margin-bottom:5px}
+.yuki-detail .yuki-process-grid--real h3{font-size:14px}
+.yuki-detail .yuki-process-grid--real p{font-size:12px;line-height:1.9}
+@media(max-width:1000px){
+ .yuki-detail .yuki-hero h1{font-size:clamp(37px,4.6vw,54px)}
+ .yuki-detail .yuki-concept-grid{gap:25px}
+ .yuki-detail .yuki-symbol-story{gap:20px}
+}
+@media(max-width:720px){
+ .yuki-detail .yuki-hero{grid-template-columns:1fr}
+ .yuki-detail .yuki-hero h1{font-size:clamp(40px,9vw,57px);white-space:normal}
+ .yuki-detail .yuki-hero h2{font-size:23px}
+ .yuki-detail .yuki-concept-grid,.yuki-detail .yuki-symbol-story{grid-template-columns:1fr;gap:18px}
+ .yuki-detail .yuki-concept-message{padding:0;border:0}
+ .yuki-detail .yuki-concept-keywords{padding:0}
+ .yuki-detail .yuki-symbol-feature img{aspect-ratio:1.5}
+ .yuki-detail .yuki-symbol-points{gap:13px}
+ .yuki-detail .yuki-process-grid--real .yuki-process-visual{height:150px}
+}
+@media(max-width:420px){
+ .yuki-detail .yuki-hero h1{font-size:clamp(37px,9vw,44px)}
+ .yuki-detail .yuki-process-grid--real{grid-template-columns:1fr 1fr;gap:14px}
+ .yuki-detail .yuki-process-grid--real .yuki-process-visual{height:116px}
+ .yuki-detail .yuki-process-grid--real h3{font-size:12px}
+ .yuki-detail .yuki-process-grid--real p{font-size:11px}
+}
