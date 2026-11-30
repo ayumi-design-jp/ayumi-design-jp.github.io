@@ -672,3 +672,56 @@
     height: 28px;
   }
 }
+
+/* AYUMI.DESIGN | ABOUT hero polish
+   Load AFTER about-page.css, hero-layout.css and hero-spacing-experience.css.
+   ABOUT only. Matches EXPERIENCE's kicker and inner gutter. */
+
+/* Keep the same baseline inset as EXPERIENCE (desktop 36px). */
+.about-editorial .about-cover>.about-cover-inner .about-cover-copy {
+  box-sizing: border-box;
+  padding: 28px 36px;
+}
+
+/* EXPERIENCE: 13px, medium-bold, warm orange, 0.19em spacing. */
+.about-editorial .about-cover .about-eyebrow {
+  margin: 0 0 6px;
+  color: #d48a61;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .19em;
+  line-height: 1.65;
+}
+
+/* Decorative hand-lettering on the right: understated, no overlap with title. */
+.about-editorial .about-cover .about-handwritten {
+  right: 12%;
+  top: 12%;
+  opacity: .3;
+  font-size: 19px;
+  line-height: 1.65;
+  transform: rotate(-10deg);
+}
+
+@media (max-width: 960px) {
+  .about-editorial .about-cover>.about-cover-inner .about-cover-copy {
+    padding-inline: 24px;
+  }
+
+  .about-editorial .about-cover .about-handwritten {
+    right: 4%;
+    opacity: .22;
+  }
+}
+
+@media (max-width: 660px) {
+  .about-editorial .about-cover>.about-cover-inner .about-cover-copy {
+    padding: 29px 16px;
+    width: 100%;
+    max-width: none;
+  }
+
+  .about-editorial .about-cover .about-handwritten {
+    display: none;
+  }
+}
