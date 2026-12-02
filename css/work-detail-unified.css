@@ -1,0 +1,278 @@
+/* AYUMI.DESIGN | Work details shared header (LUMO-based)
+   This stylesheet is loaded LAST on all five work detail pages.
+   Unique content below this shared frame continues to use the existing page-specific CSS.
+*/
+.work-unified,
+.work-unified * {
+  box-sizing: border-box
+}
+
+.work-unified {
+  background: #f8f5f1;
+  color: #302923;
+  width: 100%;
+  padding: 26px 0 0;
+  overflow: hidden;
+}
+
+.work-unified__container {
+  width: min(1180px, calc(100% - 72px));
+  margin-inline: auto
+}
+
+.work-unified__breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 26px;
+  padding: 0;
+  color: #635951;
+  font: 500 12px/1.7 'DM Sans', 'Noto Sans JP', sans-serif;
+  letter-spacing: .02em;
+}
+
+.work-unified__breadcrumb a {
+  color: #b47b5b;
+  text-decoration: none
+}
+
+.work-unified__breadcrumb a:hover {
+  text-decoration: underline
+}
+
+.work-unified__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
+  gap: clamp(32px, 4.5vw, 58px);
+  align-items: center;
+  min-height: 385px;
+}
+
+.work-unified__copy {
+  min-width: 0;
+  padding: 14px 0 20px
+}
+
+.work-unified__kicker {
+  margin: 0 0 20px;
+  color: #a07967;
+  font: 600 12px/1.65 'DM Sans', 'Noto Sans JP', sans-serif;
+  letter-spacing: .22em;
+}
+
+.work-unified__logo {
+  display: block;
+  width: min(290px, 85%);
+  height: 86px;
+  object-fit: contain;
+  object-position: left center;
+  margin: 0 0 9px;
+  mix-blend-mode: multiply;
+}
+
+.work-unified__copy h1 {
+  margin: 0 0 12px;
+  color: #302923;
+  font-family: Georgia, 'Noto Serif JP', serif;
+  font-size: clamp(29px, 3.05vw, 44px);
+  font-weight: 400;
+  line-height: 1.48;
+  letter-spacing: .025em;
+}
+
+.work-unified--lumo .work-unified__copy h1 {
+  font-size: clamp(26px, 2.65vw, 38px)
+}
+
+.work-unified__subtitle {
+  margin: 0 0 15px;
+  color: #453a34;
+  font-family: 'Noto Serif JP', Georgia, serif;
+  font-size: clamp(18px, 1.85vw, 25px);
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+.work-unified__lead {
+  max-width: 560px;
+  margin: 14px 0 0;
+  color: #5b524a;
+  font: 400 14px/2 'DM Sans', 'Noto Sans JP', sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.work-unified__media {
+  width: 100%;
+  height: 350px;
+  min-width: 0;
+  overflow: hidden;
+  background: #eee7df;
+  display: grid;
+  place-items: center;
+}
+
+.work-unified__media img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.work-unified--yuki .work-unified__media img,
+.work-unified--volleyball .work-unified__media img,
+.work-unified--clinic .work-unified__media img,
+.work-unified--promotion .work-unified__media img {
+  object-fit: contain
+}
+
+.work-unified--yuki .work-unified__media {
+  background: #f3ede6
+}
+
+.work-unified--volleyball .work-unified__media {
+  background: #fbfaf8
+}
+
+.work-unified--clinic .work-unified__media {
+  background: #ede6df
+}
+
+.work-unified--promotion .work-unified__media {
+  background: #f7eee6
+}
+
+.work-unified__meta {
+  margin: 26px 0 0;
+  padding: 20px 0 26px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid #d8cfc7;
+  gap: 0;
+}
+
+.work-unified__meta-item {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  border-left: 1px solid #cfc5bb;
+  padding: 0 18px 0 20px;
+  font: 400 13px/1.7 'DM Sans', 'Noto Sans JP', sans-serif;
+  color: #5b524a;
+}
+
+.work-unified__meta-item:first-child {
+  padding-left: 16px
+}
+
+.work-unified__meta-item small {
+  color: #94867d;
+  letter-spacing: .19em;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+@media (max-width:900px) {
+  .work-unified__container {
+    width: min(1180px, calc(100% - 48px))
+  }
+
+  .work-unified__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    min-height: 0
+  }
+
+  .work-unified__media {
+    height: 300px
+  }
+
+  .work-unified__copy h1 {
+    font-size: clamp(27px, 3.6vw, 36px)
+  }
+
+  .work-unified__lead {
+    font-size: 13px
+  }
+}
+
+@media (max-width:680px) {
+  .work-unified {
+    padding-top: 19px
+  }
+
+  .work-unified__container {
+    width: calc(100% - 32px)
+  }
+
+  .work-unified__breadcrumb {
+    margin-bottom: 13px;
+    font-size: 11px
+  }
+
+  .work-unified__grid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px
+  }
+
+  .work-unified__copy {
+    padding: 8px 0 0
+  }
+
+  .work-unified__kicker {
+    font-size: 10px;
+    margin-bottom: 12px
+  }
+
+  .work-unified__copy h1 {
+    font-size: 30px
+  }
+
+  .work-unified--lumo .work-unified__copy h1 {
+    font-size: 27px
+  }
+
+  .work-unified__subtitle {
+    font-size: 20px
+  }
+
+  .work-unified__logo {
+    height: 70px;
+    margin-bottom: 7px
+  }
+
+  .work-unified__lead {
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 10px
+  }
+
+  .work-unified__media {
+    height: auto;
+    aspect-ratio: 1.5/1
+  }
+
+  .work-unified__meta {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    padding: 20px 0 22px;
+    margin-top: 20px
+  }
+
+  .work-unified__meta-item {
+    padding: 0 0 0 13px !important;
+    font-size: 12px;
+    gap: 3px
+  }
+}
+
+/* WORKS詳細5ページ：ヘッダー幅を統一 */
+.site-header>.container.header-row {
+  width: min(1180px, calc(100% - 72px));
+  max-width: 1180px;
+  margin-inline: auto;
+}

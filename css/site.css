@@ -2583,7 +2583,7 @@ button:focus-visible {
 /* HERO: original heading as live selectable text; collage is background illustration */
 .home-hero {
     background-color: #faf7f1;
-    background-image: linear-gradient(90deg, #faf7f1 0%, rgba(250, 247, 241, .97) 27%, rgba(250, 247, 241, .52) 48%, rgba(250, 247, 241, 0) 70%), url('../images/hero-visual.jpg');
+    background-image: linear-gradient(90deg, #faf7f1 0%, rgba(250, 247, 241, .97) 27%, rgba(250, 247, 241, .52) 48%, rgba(250, 247, 241, 0) 70%), url('../images/hero-visual.png');
     background-repeat: no-repeat;
     background-position: center, center 53%;
     background-size: cover
@@ -2816,7 +2816,7 @@ button:focus-visible {
         content: '';
         display: block;
         aspect-ratio: 1.6;
-        background: url('../images/hero-visual.jpg') center/cover no-repeat
+        background: url('../images/hero-visual.png') center/cover no-repeat
     }
 
     .home-hero .hero-description br {
@@ -2989,4 +2989,21 @@ button:focus-visible {
     display: inline-block;
     margin: 0 12px;
     color: #cbb9ae;
+}
+
+/* HOME：笑顔のメッセージ */
+.hero-words .hero-smile {
+    margin: 12px 0 8px;
+    color: #B9795B;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.8;
+    letter-spacing: 0.04em;
+}
+
+@media (max-width: 600px) {
+    .hero-words .hero-smile {
+        font-size: 13px;
+        margin: 10px 0 6px;
+    }
 }

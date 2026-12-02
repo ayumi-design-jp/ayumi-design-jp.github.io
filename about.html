@@ -14,7 +14,88 @@
 
 
 
-<link href="css/site.css" rel="stylesheet"/><link href="css/about-page.css" rel="stylesheet"/><link href="css/hero.css" rel="stylesheet"/><link href="css/components.css" rel="stylesheet"/></head>
+<link href="css/site.css" rel="stylesheet"/><link href="css/about-page.css" rel="stylesheet"/><link href="css/hero.css" rel="stylesheet"/><link href="css/components.css" rel="stylesheet"/><style>
+
+/* ABOUT | LOGO STORY — page-scoped, no changes to shared CSS */
+.about-editorial .about-logo-story {
+  max-width:1180px;
+  width:calc(100% - 72px);
+  margin:34px auto 54px;
+  padding:0;
+}
+.about-editorial .about-logo-story__panel {
+  border:1px solid rgba(170,144,122,.22);
+  background:linear-gradient(115deg,#fbf6f1 0%,#fffdfb 100%);
+  border-radius:10px;
+  padding:clamp(28px,4vw,52px);
+}
+.about-editorial .about-logo-story__eyebrow {
+  font-size:11px;
+  letter-spacing:.19em;
+  font-weight:600;
+  color:#ae7d67;
+  margin:0 0 14px;
+}
+.about-editorial .about-logo-story__heading {
+  font-family:'Noto Serif JP',YuMincho,'Yu Mincho',serif;
+  font-weight:400;
+  letter-spacing:.06em;
+  line-height:1.6;
+  font-size:clamp(22px,2.25vw,30px);
+  color:#302923;
+  margin:0 0 28px;
+}
+.about-editorial .about-logo-story__grid {
+  display:grid;
+  grid-template-columns:minmax(210px,.75fr) minmax(0,1.35fr);
+  gap:clamp(28px,4vw,62px);
+  align-items:center;
+}
+.about-editorial .about-logo-story__visual {
+  margin:0;
+  display:grid;
+  place-items:center;
+  min-height:240px;
+  padding:30px;
+  border-radius:8px;
+  background:rgba(255,255,255,.82);
+}
+.about-editorial .about-logo-story__visual img {
+  display:block;
+  width:min(100%,240px);
+  height:auto;
+  object-fit:contain;
+  mix-blend-mode:multiply;
+}
+.about-editorial .about-logo-story__copy p {
+  font-size:14px;
+  line-height:2.1;
+  letter-spacing:.025em;
+  color:#514840;
+  margin:0 0 16px;
+}
+.about-editorial .about-logo-story__copy p:last-child { margin-bottom:0; }
+.about-editorial .about-logo-story__closing {
+  margin-top:24px !important;
+  color:#a9684e !important;
+  font-weight:600;
+}
+@media(max-width:900px) {
+  .about-editorial .about-logo-story { width:calc(100% - 48px); }
+  .about-editorial .about-logo-story__grid { gap:25px; grid-template-columns:minmax(170px,.7fr) minmax(0,1.3fr); }
+  .about-editorial .about-logo-story__visual { min-height:220px; padding:20px; }
+}
+@media(max-width:660px) {
+  .about-editorial .about-logo-story { width:calc(100% - 32px); margin:26px auto 38px; }
+  .about-editorial .about-logo-story__panel { padding:25px 20px 29px; }
+  .about-editorial .about-logo-story__heading { margin-bottom:19px; }
+  .about-editorial .about-logo-story__grid { grid-template-columns:1fr; gap:22px; }
+  .about-editorial .about-logo-story__visual { min-height:0; padding:24px; }
+  .about-editorial .about-logo-story__visual img { width:min(62%,210px); }
+  .about-editorial .about-logo-story__copy p { font-size:13px; line-height:1.95; }
+}
+</style>
+</head>
 <body id="top">
 <a class="skip" href="#main">本文へ移動</a>
 <header class="site-header">
@@ -87,6 +168,24 @@
 <p class="ayu-brand__description">グラフィックデザインや販促デザインを制作の軸に、ただきれいに仕上げるだけではなく、「誰に、何を、どう伝えるか」を大切にしています。相手の想いや使う場面を考え、ちょっとしたアイデアや工夫をプラスすることで、より伝わるデザインを目指しています。</p>
 </div>
 </div>
+</section>
+
+<section class="about-logo-story" aria-labelledby="logo-story-title">
+  <div class="about-logo-story__panel">
+    <p class="about-logo-story__eyebrow">LOGO STORY</p>
+    <h2 class="about-logo-story__heading" id="logo-story-title">「歩」から生まれた、笑顔のかたち。</h2>
+    <div class="about-logo-story__grid">
+      <figure class="about-logo-story__visual">
+        <img src="images/logo-original.jpg" alt="「歩」の文字と笑顔をモチーフにした、家族への想いを込めたオリジナルロゴ" loading="lazy" />
+      </figure>
+      <div class="about-logo-story__copy">
+        <p>このロゴは、私の名前である「歩」という漢字をもとに、にっこり笑う顔をイメージしてデザインしました。</p>
+        <p>左右にある赤い2つの丸は、2人の子どもたち。下の丸は夫を表しています。少しふくらんだほっぺは、私らしいチャームポイントです。</p>
+        <p>家族3人に支えられて、笑顔でいられる私。その温かな気持ちを、ひとつのかたちにしました。</p>
+        <p class="about-logo-story__closing">私が笑顔でいられるように、デザインを通して、誰かにも笑顔を届けられたら。</p>
+      </div>
+    </div>
+  </div>
 </section>
 <section aria-label="制作姿勢とスキル・強み" class="container about-section about-triple">
 <div class="about-triple-col">
