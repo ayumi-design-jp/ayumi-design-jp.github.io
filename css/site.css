@@ -703,12 +703,12 @@ p {
     object-fit: cover
 }
 
-.work-item:nth-child(2)>img {
+.work-item[href="yuki.html"]>img {
     object-fit: contain;
     background: #f4ebe2
 }
 
-.work-item:nth-child(3)>img {
+.work-item[href="volleyball.html"]>img {
     object-position: top
 }
 
@@ -3007,3 +3007,6 @@ button:focus-visible {
         margin: 10px 0 6px;
     }
 }
+/* HOME WORKS: enterprise work first, then other four pieces */
+#works .promotion-feature.promo-illustrated { margin-top: 0; margin-bottom: 30px; }
+#works .featured-grid { margin-top: 0; }
