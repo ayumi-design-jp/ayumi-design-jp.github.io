@@ -1,48 +1,322 @@
 /* PROFILE: ABOUT + EXPERIENCE integration. All rules page-scoped. */
-.profile-page{background:#fcfaf7}
-.profile-page .about-cover{margin-bottom:0}
-.profile-page .profile-index{padding:25px 0 22px;border-bottom:1px solid #e8dfd8;margin-bottom:24px}
-.profile-page .profile-index__label{font-size:11px;letter-spacing:.18em;color:#ba7d5f;margin:0 0 13px;font-weight:600}
-.profile-page .profile-index__label span{font-size:10px;letter-spacing:.07em;color:#877970;margin-left:10px;font-weight:400}
-.profile-page .profile-index__links{display:flex;flex-wrap:wrap;gap:9px}
-.profile-page .profile-index__links a{font-size:12px;line-height:1.55;padding:9px 15px;border:1px solid #e6d9cd;border-radius:50px;color:#615249;background:#fffdfb;text-decoration:none;transition:color .18s,border-color .18s,background .18s}
-.profile-page .profile-index__links a:hover,.profile-page .profile-index__links a:focus-visible{border-color:#c78766;background:#fcf1e9;color:#9d5b40}
-.profile-page [id^="profile-"],.profile-page #logo-story-title{scroll-margin-top:100px}
-.profile-page .about-profile-section{padding-top:38px;padding-bottom:42px}
-.profile-page .profile-experience{width:100%}
-.profile-page .profile-experience .exp-shell{width:min(1180px,calc(100% - 72px));padding:48px 0 36px}
-.profile-page .profile-experience .exp-strength-grid{margin-bottom:14px}
-.profile-page .profile-strengths-extra{border-top:1px solid #e7ddd4;padding-top:22px;margin-top:12px}
-.profile-page .profile-strengths-extra .about-triple-col{border:none;padding:0;width:100%;max-width:none}
-.profile-page .profile-strengths-extra .about-strength-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;row-gap:3px}
-.profile-page .profile-strengths-extra .about-section-label{margin-bottom:12px}
-.profile-page .profile-career-section{border-top:1px solid #eae0d8}
-.profile-page .profile-career-section .exp-shell{padding-top:44px;padding-bottom:48px}
-.profile-page .profile-skill-section,.profile-page .profile-approach-section{border-top:1px solid #e9dfd7;padding-top:40px;padding-bottom:42px}
-.profile-page .profile-skill-section>.about-triple-col,.profile-page .profile-approach-section>.about-triple-col{border:none!important;padding:0!important;width:100%;max-width:none}
-.profile-page .profile-skill-section .about-skill-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 12px;max-width:980px;margin:25px auto 0}
-.profile-page .profile-skill-section .about-skill{text-align:center}
-.profile-page .profile-skill-section .about-skill>span{margin-left:auto;margin-right:auto}
-.profile-page .profile-approach-section .approach-item{max-width:100%;margin-bottom:0}
-.profile-page .profile-approach-section{display:block}
-.profile-page .profile-approach-section>.about-triple-col{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.profile-page .profile-approach-section .about-section-label{grid-column:1/-1;margin-bottom:6px}
-.profile-page .profile-approach-section .approach-item{align-items:flex-start;background:#fbf6f1;border:1px solid #eee5de;border-radius:11px;padding:22px 15px}
-.profile-page .ayu-brand--about{margin-top:18px}
-.profile-page .about-logo-story{margin-top:38px}
-.profile-page .profile-vision-note{border-left:2px solid #d1a089;padding-left:14px;margin-top:18px!important;font-size:12px!important;color:#6e625d!important}
-@media(max-width:900px){
- .profile-page .profile-approach-section>.about-triple-col{grid-template-columns:1fr}
- .profile-page .profile-approach-section .about-section-label{grid-column:auto}
- .profile-page .profile-skill-section .about-skill-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.profile-page {
+    background: #fcfaf7
 }
-@media(max-width:660px){
- .profile-page .profile-index{padding:18px 0;margin-bottom:8px}
- .profile-page .profile-index__links{gap:8px}
- .profile-page .profile-index__links a{padding:8px 12px;font-size:11px}
- .profile-page .profile-experience .exp-shell{width:calc(100% - 34px);padding:35px 0}
- .profile-page .profile-strengths-extra .about-strength-list{grid-template-columns:1fr}
- .profile-page .profile-skill-section,.profile-page .profile-approach-section{padding-top:32px;padding-bottom:36px}
- .profile-page .profile-skill-section .about-skill-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
- .profile-page .profile-approach-section .approach-item{padding:15px}
+
+.profile-page .about-cover {
+    margin-bottom: 0
+}
+
+.profile-page .profile-index {
+    padding: 25px 0 22px;
+    border-bottom: 1px solid #e8dfd8;
+    margin-bottom: 24px
+}
+
+.profile-page .profile-index__label {
+    font-size: 11px;
+    letter-spacing: .18em;
+    color: #ba7d5f;
+    margin: 0 0 13px;
+    font-weight: 600
+}
+
+.profile-page .profile-index__label span {
+    font-size: 10px;
+    letter-spacing: .07em;
+    color: #877970;
+    margin-left: 10px;
+    font-weight: 400
+}
+
+.profile-page .profile-index__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px
+}
+
+.profile-page .profile-index__links a {
+    font-size: 12px;
+    line-height: 1.55;
+    padding: 9px 15px;
+    border: 1px solid #e6d9cd;
+    border-radius: 50px;
+    color: #615249;
+    background: #fffdfb;
+    text-decoration: none;
+    transition: color .18s, border-color .18s, background .18s
+}
+
+.profile-page .profile-index__links a:hover,
+.profile-page .profile-index__links a:focus-visible {
+    border-color: #c78766;
+    background: #fcf1e9;
+    color: #9d5b40
+}
+
+.profile-page [id^="profile-"],
+.profile-page #logo-story-title {
+    scroll-margin-top: 100px
+}
+
+.profile-page .about-profile-section {
+    padding-top: 38px;
+    padding-bottom: 42px
+}
+
+.profile-page .profile-experience {
+    width: 100%
+}
+
+.profile-page .profile-experience .exp-shell {
+    width: min(1180px, calc(100% - 72px));
+    padding: 48px 0 36px
+}
+
+.profile-page .profile-experience .exp-strength-grid {
+    margin-bottom: 14px
+}
+
+.profile-page .profile-strengths-extra {
+    border-top: 1px solid #e7ddd4;
+    padding-top: 22px;
+    margin-top: 12px
+}
+
+.profile-page .profile-strengths-extra .about-triple-col {
+    border: none;
+    padding: 0;
+    width: 100%;
+    max-width: none
+}
+
+.profile-page .profile-strengths-extra .about-strength-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+    row-gap: 3px
+}
+
+.profile-page .profile-strengths-extra .about-section-label {
+    margin-bottom: 12px
+}
+
+.profile-page .profile-career-section {
+    border-top: 1px solid #eae0d8
+}
+
+.profile-page .profile-career-section .exp-shell {
+    padding-top: 44px;
+    padding-bottom: 48px
+}
+
+.profile-page .profile-skill-section,
+.profile-page .profile-approach-section {
+    border-top: 1px solid #e9dfd7;
+    padding-top: 40px;
+    padding-bottom: 42px
+}
+
+.profile-page .profile-skill-section>.about-triple-col,
+.profile-page .profile-approach-section>.about-triple-col {
+    border: none !important;
+    padding: 0 !important;
+    width: 100%;
+    max-width: none
+}
+
+.profile-page .profile-skill-section .about-skill-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px 12px;
+    max-width: 980px;
+    margin: 25px auto 0
+}
+
+.profile-page .profile-skill-section .about-skill {
+    text-align: center
+}
+
+.profile-page .profile-skill-section .about-skill>span {
+    margin-left: auto;
+    margin-right: auto
+}
+
+.profile-page .profile-approach-section .approach-item {
+    max-width: 100%;
+    margin-bottom: 0
+}
+
+.profile-page .profile-approach-section {
+    display: block
+}
+
+.profile-page .profile-approach-section>.about-triple-col {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px
+}
+
+.profile-page .profile-approach-section .about-section-label {
+    grid-column: 1/-1;
+    margin-bottom: 6px
+}
+
+.profile-page .profile-approach-section .approach-item {
+    align-items: flex-start;
+    background: #fbf6f1;
+    border: 1px solid #eee5de;
+    border-radius: 11px;
+    padding: 22px 15px
+}
+
+.profile-page .ayu-brand--about {
+    margin-top: 18px
+}
+
+.profile-page .about-logo-story {
+    margin-top: 38px
+}
+
+.profile-page .profile-vision-note {
+    border-left: 2px solid #d1a089;
+    padding-left: 14px;
+    margin-top: 18px !important;
+    font-size: 12px !important;
+    color: #6e625d !important
+}
+
+@media(max-width:900px) {
+    .profile-page .profile-approach-section>.about-triple-col {
+        grid-template-columns: 1fr
+    }
+
+    .profile-page .profile-approach-section .about-section-label {
+        grid-column: auto
+    }
+
+    .profile-page .profile-skill-section .about-skill-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr))
+    }
+}
+
+@media(max-width:660px) {
+    .profile-page .profile-index {
+        padding: 18px 0;
+        margin-bottom: 8px
+    }
+
+    .profile-page .profile-index__links {
+        gap: 8px
+    }
+
+    .profile-page .profile-index__links a {
+        padding: 8px 12px;
+        font-size: 11px
+    }
+
+    .profile-page .profile-experience .exp-shell {
+        width: calc(100% - 34px);
+        padding: 35px 0
+    }
+
+    .profile-page .profile-strengths-extra .about-strength-list {
+        grid-template-columns: 1fr
+    }
+
+    .profile-page .profile-skill-section,
+    .profile-page .profile-approach-section {
+        padding-top: 32px;
+        padding-bottom: 36px
+    }
+
+    .profile-page .profile-skill-section .about-skill-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px
+    }
+
+    .profile-page .profile-approach-section .approach-item {
+        padding: 15px
+    }
+}
+
+
+/* PROFILE：スマホのキービジュアル調整 */
+@media (max-width: 660px) {
+
+    /* 写真の右側（パソコン）を中心に表示 */
+    .profile-page .about-cover {
+        background-position: center, 85% center;
+
+        /* 文字を読みやすくする白いグラデーション */
+        background-image:
+            linear-gradient(180deg,
+                rgba(252, 250, 248, 0.90) 0%,
+                rgba(252, 250, 248, 0.80) 48%,
+                rgba(252, 250, 248, 0.35) 100%),
+            url("../images/about-workspace.jpg");
+    }
+
+    /* 見出しが途中で改行されないように調整 */
+    .profile-page .about-cover h1 {
+        font-size: 23px;
+        line-height: 1.7;
+        letter-spacing: 0.03em;
+    }
+
+    /* 説明文を読みやすく */
+    .profile-page .about-lead {
+        color: #38312d;
+        line-height: 1.9;
+    }
+}
+
+/* =========================================
+   PROFILE：スマホ表示の調整
+   ・キービジュアルの高さと余白
+   ・説明文の自然な改行
+========================================= */
+
+@media (max-width: 660px) {
+
+    /* キービジュアルの高さ調整 */
+    .profile-page .about-cover {
+        min-height: 0;
+    }
+
+    .profile-page .about-cover-inner {
+        min-height: 0;
+    }
+
+    /* 文字部分の上下余白 */
+    .profile-page .about-cover-copy {
+        padding-top: 24px;
+        padding-bottom: 16px;
+    }
+
+    /* 説明文の強制改行を解除 */
+    .profile-page .about-lead br {
+        display: none;
+    }
+
+}
+
+/* PROFILE：スマホのキービジュアル高さ調整 */
+@media (max-width: 660px) {
+
+    .profile-page.about-editorial .about-cover>.about-cover-inner {
+        height: auto;
+        min-height: 370px;
+    }
+
+    .profile-page.about-editorial .about-cover .about-cover-copy {
+        padding-top: 24px;
+        padding-bottom: 20px;
+    }
+
+    /* 説明文の強制改行を解除 */
+    .profile-page .about-lead br {
+        display: none;
+    }
+
 }
